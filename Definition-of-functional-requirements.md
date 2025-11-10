@@ -10,3 +10,10 @@ At the same time I will try to keep Django Apps isolated from each other as poss
 
 For the front end I would like to choose something with SSR like Nuxt.js because I like the design of Vue framework, how it tries to implement web components. I didn't work with Nuxt yet, so wish me good luck.
 
+Modules I'm going to implement on the first sprint:
+* Content
+
+Requirements list for the first sprint:
+* Content Module
+* Color Scheme selection
+* Adaptive Theme
